@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sonsuz Labirent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@1,7..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="ui">
+    <h1>Sonsuz Labirent</h1>
+    <p class="hint">WASD veya ok tuşları · Duvarlara değme!</p>
+    <div class="stats">
+      <span>Mesafe: <strong id="score">0</strong> m</span>
+      <span>Keşif: <strong id="explored">0</strong></span>
+    </div>
+  </div>
+
+  <canvas id="game"></canvas>
+
+  <div id="overlay" class="hidden">
+    <div class="panel">
+      <h2>Duvara çarptın!</h2>
+      <p>Labirent seni yuttu. Tekrar dene.</p>
+      <button id="restart">Yeniden Başla</button>
+    </div>
+  </div>
+
+  <div id="start-screen">
+    <div class="panel">
+      <p class="tag">çıkmaz</p>
+      <p class="lead">
+        küçük bir kareyle labirente girersin.
+        duvarlar sert; yol önünde açılır, geride kapanmaz.
+        hangi köşeye gidersen oradan uzar.
+      </p>
+      <p class="controls">ok tuşları ya da wasd</p>
+      <button id="start-btn">gir</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
